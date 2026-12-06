@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FileFinder
+Comment=Search files with fd, ripgrep, fzf or FSearch
+Exec=filefinder
+Icon=filefinder
+Terminal=false
+Categories=Utility;FileTools;
+Keywords=search;find;files;fd;ripgrep;fzf;fsearch;

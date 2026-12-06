@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FileFinder
+Comment=Search files with fd, ripgrep, fzf or FSearch
+Exec=python3 -m filefinder
+Path=/home/bernie/Downloads/Projects/learn/FD-Filefinder
+Terminal=false
+Categories=Utility;FileTools;
+Keywords=search;find;files;fd;ripgrep;fzf;fsearch;
