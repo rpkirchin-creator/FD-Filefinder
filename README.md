@@ -8,6 +8,19 @@ RPKirchin-creator Version 1.0.2
 - **fzf**: fuzzy ranking of an fd or ripgrep file list (`fzf --filter`)
 - **FSearch**: opens the FSearch GUI with your query
 
+![Page1](Screenshot1.png)
+
+![about](Screenshot2.png)
+
+![dependecies](Screenshot3.png)
+
+
+
+
+
+
+
+
 ## Using the app
 
 - **About** shows the app information and links to the prerequisites and search tools.
